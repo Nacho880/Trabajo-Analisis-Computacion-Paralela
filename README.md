@@ -1,13 +1,12 @@
 # Trabajo Analisis — Cruz Morada
 
-Curso: Computación Paralela y Distribuida
-Institución: Universidad Tecnológica Metropolitana (UTEM)
-Entrega: 10 de julio de 2026
-Integrantes:
-
-[Matias Fernandez]
-[Camilo Moya]
-[Ignacio Ortega]
+**Curso:** Computación Paralela y Distribuida  
+**Institución:** Universidad Tecnológica Metropolitana (UTEM)  
+**Entrega:** 10 de julio de 2026  
+**Integrantes:**
+- [Matias Fernandez]
+- [Camilo Moya]
+- [Ignacio Ortega]
 
 Pipeline completo de carga, limpieza, análisis
 exploratorio, inferencia estadística y modelado predictivo/descriptivo sobre
